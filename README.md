@@ -1,6 +1,6 @@
 ### Brian Duenas
 
-Member of Technical Staff at **IBM**. I build cloud-native software and internal developer tools, mostly in Python and TypeScript: Kubernetes ML infrastructure, LLM/MCP agent workflows, and quantum tooling.
+Member of Technical Staff at **IBM**. I build cloud-native software and internal developer tools, mostly in Python and TypeScript: Kubernetes ML infrastructure, LLM/MCP agent workflows, and distributed systems.
 
 **Selected work**
 - [finetune-controller](https://github.com/acceleratedscience/finetune-controller) - Job-scheduling API for fine-tuning ML models on Kubernetes clusters
